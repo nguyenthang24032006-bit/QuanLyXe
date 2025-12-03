@@ -1,0 +1,2 @@
+xm001|xemay|2025|toyota|do|100|100000000.00|tot|japan|XeGanMay|199|so|100
+oto001|honda civic|2025|toyota|trang|2500|945000000.00|tot|da nang|XeOto|5|1000|hatback
